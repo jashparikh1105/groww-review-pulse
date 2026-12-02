@@ -1,0 +1,41 @@
+# ------------------------------------------------------------------
+# Groww Review Pulse — central configuration (no code changes needed)
+# Secrets live in .env (local) or Streamlit "Secrets" (cloud).
+# ------------------------------------------------------------------
+product:
+  name: "Groww"
+  play_store_app_id: "com.nextbillion.groww"
+  play_store_url: "https://play.google.com/store/apps/details?id=com.nextbillion.groww"
+
+reviews:
+  csv_path: "data/groww_reviews.csv"
+  weeks: 12                 # analyse the last 8–12 weeks (brief); 12 = more data
+  per_week_sample: 120      # balanced sample per week so every week is represented
+  max_fetch: 20000          # safety cap when downloading
+  lang: "en"
+  country: "in"
+  min_words_for_themes: 5   # very short reviews ("good app") are counted but not clustered
+
+themes:
+  max_themes: 5             # brief: cluster into max 5 themes
+  top_n: 3                  # brief: identify top 3
+  samples_per_theme_for_llm: 15
+  quotes: 3                 # brief: 3 real user quotes
+  quote_min_chars: 40
+  quote_max_chars: 280
+
+embedding:
+  backend: "auto"           # auto | minilm | tfidf   (auto = try MiniLM, fall back to TF-IDF)
+  minilm_model: "sentence-transformers/all-MiniLM-L6-v2"
+  random_state: 42
+
+llm:
+  temperature: 0.2
+  max_tokens: 1200
+  timeout_seconds: 60
+
+outputs:
+  dir: "outputs"
+  pulse_max_words: 250      # brief: ≤250 words
+  explainer_max_bullets: 6  # brief: ≤6 bullets
+  explainer_source_links: 2 # brief: 2 official links

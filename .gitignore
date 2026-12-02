@@ -1,0 +1,13 @@
+.env
+.streamlit/secrets.toml
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.model_cache/
+outputs/notes_doc.md
+outputs/email_drafts/
+outputs/approval_log.jsonl
+.DS_Store
+Thumbs.db

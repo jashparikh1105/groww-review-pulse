@@ -1,0 +1,122 @@
+# ------------------------------------------------------------------
+# Verified fee facts (the ONLY facts the explainer may use).
+# Every fact comes from the official pages listed under `sources`.
+# Re-check these pages and update `last_checked` before presenting.
+# ------------------------------------------------------------------
+last_checked: "2026-12-01"
+
+fees:
+  dp_charges:
+    label: "DP (Depository Participant) charges on selling shares"
+    keywords: ["dp charge", "dp charges", "depository", "cdsl", "demat charge", "selling charge",
+               "charge on sell", "charges on sell", "charged on selling", "16.5", "₹20 on sell",
+               "20 rs on sell", "deducted when i sold", "sell charge"]
+    implicit_cues: ["sell", "sold", "selling"]   # "hidden charge" + "sell" usually means DP charges
+    facts:
+      - "DP charges apply only when you sell shares from your demat (delivery) holdings; buying shares has no DP charge."
+      - "Per sell transaction, the charge is ₹16.5 (Groww) plus the depository fee of ₹3.5 (male) or ₹3.25 (female)."
+      - "The Groww part is ₹0 when the sell (debit) value is under ₹100."
+      - "18% GST is added on DP charges."
+      - "DP charges are separate from brokerage (₹20 or 0.1% per executed order, whichever is lower, minimum ₹5), so a delivery sell shows both."
+      - "Intraday and F&O trades have ₹0 DP charges; the full breakdown appears in the order's charges report."
+    sources:
+      - title: "Groww — Pricing (official charges page)"
+        url: "https://groww.in/pricing"
+      - title: "Groww Help — What are the different charges mentioned in the report?"
+        url: "https://groww.in/help/brokerage-and-taxes/charges-for-delivery/what-are-the-different-charges-mentioned-in-the-report"
+
+  brokerage:
+    label: "Brokerage on stock orders"
+    keywords: ["brokerage", "minimum brokerage", "₹20 per order", "20 rs per order", "0.1%", "min brokerage", "₹5 brokerage"]
+    implicit_cues: []
+    facts:
+      - "Equity delivery brokerage is ₹20 or 0.1% of the order value per executed order, whichever is lower."
+      - "A minimum brokerage of ₹5 applies per executed order."
+      - "SEBI caps brokerage for equity delivery at 2.5% of the trade value."
+      - "18% GST is added on brokerage."
+      - "Brokerage is separate from statutory charges such as STT and stamp duty."
+    sources:
+      - title: "Groww — Pricing (official charges page)"
+        url: "https://groww.in/pricing"
+      - title: "Groww Help — What is the charge for a buy order (delivery)?"
+        url: "https://groww.in/help/stocks,-f&o,-ipo-&-mtf/sx-pricing/what-is-the-charge-for-buy-order-delivery"
+
+  statutory_charges:
+    label: "Statutory charges (STT, stamp duty, exchange and SEBI fees, GST)"
+    keywords: ["stt", "stamp duty", "gst", "exchange charge", "transaction charge", "sebi charge", "turnover charge", "tax deducted", "government charge"]
+    implicit_cues: []
+    facts:
+      - "For equity delivery, STT is 0.1% on both buy and sell."
+      - "Stamp duty for equity delivery is 0.015% on the buy side only."
+      - "Exchange transaction charges are 0.00307% (NSE) or 0.00375% (BSE), and the SEBI turnover charge is 0.0001%."
+      - "18% GST applies to brokerage, DP, exchange, SEBI turnover and IPFT charges; it is not applied to STT or stamp duty."
+      - "These charges are levied under exchange and government rules and appear line by line in the charges report."
+    sources:
+      - title: "Groww — Pricing (official charges page)"
+        url: "https://groww.in/pricing"
+      - title: "Groww Help — What is the charge for a buy order (delivery)?"
+        url: "https://groww.in/help/stocks,-f&o,-ipo-&-mtf/sx-pricing/what-is-the-charge-for-buy-order-delivery"
+
+  exit_load:
+    label: "Exit load on mutual fund redemption"
+    keywords: ["exit load", "exit charge", "redemption charge", "redeem charge", "charged on redemption", "withdrawal charge mutual", "load charged"]
+    implicit_cues: ["redeem", "redemption", "withdraw", "mutual fund"]
+    facts:
+      - "Exit load is a fee set by the mutual fund house (AMC) when units are redeemed before a pre-defined period."
+      - "It is a percentage of the redemption value, and the rate and period differ by scheme."
+      - "Some schemes have no exit load at all."
+      - "The applicable exit load is stated in the scheme's documents and on its scheme page; it is not a Groww platform fee."
+      - "Groww offers direct mutual funds at zero commission."
+    sources:
+      - title: "SEBI Investor Website — What is Exit Load?"
+        url: "https://investor.sebi.gov.in/exit_load.html"
+      - title: "Groww — Exit Load in Mutual Funds"
+        url: "https://groww.in/p/exit-load-in-mutual-funds/"
+
+  mtf_interest:
+    label: "MTF (Margin Trading Facility) interest and charges"
+    keywords: ["mtf", "margin trading", "interest charged", "14.95", "funded amount", "margin interest"]
+    implicit_cues: []
+    facts:
+      - "MTF brokerage is 0.1% of the order value per order."
+      - "Interest is charged at 14.95% per annum on the funded amount."
+      - "Converting an intraday position to MTF applies MTF buy-order charges of 0.1% per order."
+      - "18% GST applies on brokerage."
+    sources:
+      - title: "Groww — Pricing (official charges page)"
+        url: "https://groww.in/pricing"
+      - title: "Groww — Stocks pricing"
+        url: "https://groww.in/pricing/stocks"
+
+  auto_square_off:
+    label: "Auto square-off charges on open intraday positions"
+    keywords: ["auto square", "square off", "square-off", "squared off", "₹50 charge", "50 rs charge"]
+    implicit_cues: []
+    facts:
+      - "If an open intraday position is squared off by the system, an auto square-off charge of ₹50 per position applies."
+      - "18% GST is added on auto square-off charges."
+      - "Closing the intraday position yourself before the cut-off time avoids this charge."
+    sources:
+      - title: "Groww — Pricing (official charges page)"
+        url: "https://groww.in/pricing"
+      - title: "Groww — Futures & Options pricing"
+        url: "https://groww.in/pricing/futures-and-options"
+
+  pledge_charges:
+    label: "Pledge / unpledge charges"
+    keywords: ["pledge", "unpledge", "margin pledge"]
+    implicit_cues: []
+    facts:
+      - "Pledge or unpledge orders cost ₹20 per ISIN."
+      - "18% GST is added on this charge."
+    sources:
+      - title: "Groww — Pricing (official charges page)"
+        url: "https://groww.in/pricing"
+      - title: "Groww — Futures & Options pricing"
+        url: "https://groww.in/pricing/futures-and-options"
+
+# Words that signal confusion or surprise around a charge
+confusion_cues: ["hidden", "extra", "deducted", "unexpected", "without informing", "not informed", "not mentioned",
+                 "why", "?", "suddenly", "unfair", "loot", "cheat", "scam", "more than", "too much", "high charge",
+                 "didn't know", "did not know", "no clarity", "not clear", "confus", "surprise"]
+generic_charge_words: ["charge", "charges", "fee", "fees", "deduct", "deducted", "cost", "₹", "rs ", "rupees", "commission"]

@@ -1,0 +1,11 @@
+# App + pipeline (Streamlit Community Cloud installs this file)
+streamlit>=1.40
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.4
+httpx>=0.27
+PyYAML>=6.0
+python-dotenv>=1.0
+mcp==1.30.0
+fastembed>=0.4
+google-play-scraper>=1.2.7

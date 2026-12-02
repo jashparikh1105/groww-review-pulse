@@ -1,0 +1,360 @@
+{
+  "generated_at": "2026-12-02T13:38:25",
+  "llm": {
+    "used": true,
+    "models": [
+      "llama-3.3-70b-versatile",
+      "openai/gpt-oss-20b"
+    ]
+  },
+  "stats": {
+    "reviews": 869,
+    "date_from": "09 Sep 2026",
+    "date_to": "01 Dec 2026",
+    "weeks": 13,
+    "avg_rating": 4.07,
+    "rating_counts": {
+      "1": 154,
+      "2": 25,
+      "3": 30,
+      "4": 55,
+      "5": 605
+    },
+    "analysed_on": "02 Dec 2026"
+  },
+  "insights": {
+    "clustering": {
+      "method": "MiniLM (all-MiniLM-L6-v2)",
+      "k": 4,
+      "silhouette": 0.063,
+      "clustered_reviews": 394
+    },
+    "themes": [
+      {
+        "cluster": 0,
+        "name": "Withdrawal & Fund Issues",
+        "description": "Users report delayed or missing withdrawals, account holds, and unresponsive support.",
+        "sentiment": "negative",
+        "count": 126,
+        "share_pct": 32.0,
+        "avg_rating": 2.13,
+        "keywords": [
+          "working",
+          "update",
+          "charges",
+          "money"
+        ],
+        "trend": {
+          "recent_share_pct": 11.8,
+          "earlier_share_pct": 15.1,
+          "delta_pts": -3.3,
+          "direction": "falling"
+        },
+        "rank": 1
+      },
+      {
+        "cluster": 2,
+        "name": "General Positive Experience",
+        "description": "Users praise the app’s simplicity, UI, and trading features, with occasional complaints about recent experiences.",
+        "sentiment": "positive",
+        "count": 119,
+        "share_pct": 30.2,
+        "avg_rating": 4.07,
+        "keywords": [
+          "trading",
+          "investment",
+          "platform",
+          "easy"
+        ],
+        "trend": {
+          "recent_share_pct": 11.8,
+          "earlier_share_pct": 14.1,
+          "delta_pts": -2.3,
+          "direction": "falling"
+        },
+        "rank": 2
+      },
+      {
+        "cluster": 3,
+        "name": "User-Friendly Experience",
+        "description": "All reviews highlight the app’s ease of use, smooth performance, and helpful features.",
+        "sentiment": "positive",
+        "count": 88,
+        "share_pct": 22.3,
+        "avg_rating": 4.4,
+        "keywords": [
+          "easy",
+          "user",
+          "friendly",
+          "user friendly"
+        ],
+        "trend": {
+          "recent_share_pct": 11.1,
+          "earlier_share_pct": 9.9,
+          "delta_pts": 1.2,
+          "direction": "steady"
+        },
+        "rank": 3
+      },
+      {
+        "cluster": 1,
+        "name": "App Functionality & Charges",
+        "description": "Reviews mention issues with stop-loss orders, app crashes, and high charges, alongside praise for ease of use.",
+        "sentiment": "mixed",
+        "count": 61,
+        "share_pct": 15.5,
+        "avg_rating": 3.74,
+        "keywords": [
+          "hai",
+          "ke",
+          "bahut",
+          "understand"
+        ],
+        "trend": {
+          "recent_share_pct": 7.8,
+          "earlier_share_pct": 6.8,
+          "delta_pts": 1.0,
+          "direction": "steady"
+        },
+        "rank": 4
+      }
+    ],
+    "top_themes": [
+      {
+        "cluster": 0,
+        "name": "Withdrawal & Fund Issues",
+        "description": "Users report delayed or missing withdrawals, account holds, and unresponsive support.",
+        "sentiment": "negative",
+        "count": 126,
+        "share_pct": 32.0,
+        "avg_rating": 2.13,
+        "keywords": [
+          "working",
+          "update",
+          "charges",
+          "money"
+        ],
+        "trend": {
+          "recent_share_pct": 11.8,
+          "earlier_share_pct": 15.1,
+          "delta_pts": -3.3,
+          "direction": "falling"
+        },
+        "rank": 1
+      },
+      {
+        "cluster": 2,
+        "name": "General Positive Experience",
+        "description": "Users praise the app’s simplicity, UI, and trading features, with occasional complaints about recent experiences.",
+        "sentiment": "positive",
+        "count": 119,
+        "share_pct": 30.2,
+        "avg_rating": 4.07,
+        "keywords": [
+          "trading",
+          "investment",
+          "platform",
+          "easy"
+        ],
+        "trend": {
+          "recent_share_pct": 11.8,
+          "earlier_share_pct": 14.1,
+          "delta_pts": -2.3,
+          "direction": "falling"
+        },
+        "rank": 2
+      },
+      {
+        "cluster": 3,
+        "name": "User-Friendly Experience",
+        "description": "All reviews highlight the app’s ease of use, smooth performance, and helpful features.",
+        "sentiment": "positive",
+        "count": 88,
+        "share_pct": 22.3,
+        "avg_rating": 4.4,
+        "keywords": [
+          "easy",
+          "user",
+          "friendly",
+          "user friendly"
+        ],
+        "trend": {
+          "recent_share_pct": 11.1,
+          "earlier_share_pct": 9.9,
+          "delta_pts": 1.2,
+          "direction": "steady"
+        },
+        "rank": 3
+      }
+    ],
+    "quotes": [
+      {
+        "theme": "Withdrawal & Fund Issues",
+        "rid": "R644",
+        "rating": 1,
+        "date": "01 Oct 2026",
+        "text": "one of the worst app i am unable to withdraw its been more than week when i click on there is showing something went wrong when i contacted their supprot they told me to create ticket and told me they will reply me in 1 working day today i have 2tickets open they didn't replied …",
+        "verbatim": true
+      },
+      {
+        "theme": "General Positive Experience",
+        "rid": "R774",
+        "rating": 5,
+        "date": "17 Sep 2026",
+        "text": "Dear Groww Team,I am a regular user of your platform and appreciate how easy you have made investing. I want to share some feedback to help improve the app:What is great:Simple UI: The app is very easy to navigate, even for beginners.Charges: Zero AMC and commission-free mutual …",
+        "verbatim": true
+      },
+      {
+        "theme": "User-Friendly Experience",
+        "rid": "R173",
+        "rating": 5,
+        "date": "20 Nov 2026",
+        "text": "Very good app and easy to use and more functions than any other apps.",
+        "verbatim": true
+      }
+    ],
+    "fee_issue": {
+      "fee_id": "brokerage",
+      "label": "Brokerage on stock orders",
+      "matching_reviews": 11,
+      "with_confusion_words": 2,
+      "share_of_all_reviews_pct": 1.3,
+      "avg_rating_of_matches": 2.18,
+      "confusion_summary": "Users feel the brokerage fee is hidden or not clearly displayed, and that the amount charged is higher than expected or advertised, leading to surprise and frustration.",
+      "evidence": [
+        {
+          "rid": "R115",
+          "rating": 1,
+          "text": "REALITY LOOT BY GROWW . ALL BROKERAGE APP TAKING ON INTRADAY AND EQUITY.05% OR 20 BUT GROWW TAKING .1% OR 20 WITHOUT PRIOR NOTICE. AFTER LISTING ON MARKET GROWW NOT LISTENING OF CLIENTS. …"
+        },
+        {
+          "rid": "R230",
+          "rating": 2,
+          "text": "This app is cutting literally ₹200 brokerage per f&O Buy, Sell. I am counting from 11 Nov 2026 to 14 Nov, this app has already cut ₹4,000 brokerage in 20 orders. This is a Robbery app."
+        },
+        {
+          "rid": "R369",
+          "rating": 1,
+          "text": "Never use Groww for trading or investing, as it never display brokerage on screen of transaction, and in background it deduct huge amount. …"
+        },
+        {
+          "rid": "R468",
+          "rating": 2,
+          "text": "Used to be good but now the charges are just significant, brokerage and DP charges both are significant for a company this size, zerodha is better when you look at yearly charges you have paid to groww, excluding govt …"
+        }
+      ],
+      "candidates": [
+        {
+          "fee_id": "brokerage",
+          "label": "Brokerage on stock orders",
+          "matches": 11,
+          "score": 12.0
+        },
+        {
+          "fee_id": "auto_square_off",
+          "label": "Auto square-off charges on open intraday positions",
+          "matches": 5,
+          "score": 6.5
+        },
+        {
+          "fee_id": "mtf_interest",
+          "label": "MTF (Margin Trading Facility) interest and charges",
+          "matches": 5,
+          "score": 6.0
+        },
+        {
+          "fee_id": "dp_charges",
+          "label": "DP (Depository Participant) charges on selling shares",
+          "matches": 3,
+          "score": 3.5
+        },
+        {
+          "fee_id": "statutory_charges",
+          "label": "Statutory charges (STT, stamp duty, exchange and SEBI fees, GST)",
+          "matches": 1,
+          "score": 1.0
+        }
+      ]
+    }
+  },
+  "pulse": {
+    "markdown": "## Groww Weekly Product Pulse — 02 Dec 2026\n*Source: 869 Google Play reviews, 09 Sep 2026 – 01 Dec 2026 · avg 4.07★*\n\n**Top themes**\n1. **Withdrawal & Fund Issues** (32.0%, 2.13★, falling) — Delayed or missing withdrawals, account holds, unresponsive support.\n2. **General Positive Experience** (30.2%, 4.07★, falling) — Praise for simplicity, UI, trading features; occasional complaints.\n3. **User-Friendly Experience** (22.3%, 4.4★, steady) — App praised for ease of use, smooth performance, helpful features.\n\n**What users say**\n> \"one of the worst app i am unable to withdraw its been more than week when i click on there is showing something went wrong when i contacted their supprot they told me to create ticket and told me they will reply me in 1 …\" — 1★, Withdrawal & Fund Issues\n> \"Dear Groww Team,I am a regular user of your platform and appreciate how easy you have made investing. I want to share some feedback to help improve the app:What is great:Simple UI: The app is very easy to navigate, even …\" — 5★, General Positive Experience\n> \"Very good app and easy to use and more functions than any other apps.\" — 5★, User-Friendly Experience\n\n**Key observation:** Withdrawal & Fund Issues dominate with 32% share, 126 complaints, avg rating 2.13, dropping 3.3 points. Fee confusion appears in 11 reviews, 2 mention hidden brokerage.\n\n**Action ideas**\n1. Improve withdrawal processing speed to reduce delays.\n2. Add clear brokerage fee disclosure on order confirmation screens.\n3. Implement in-app support ticket escalation for unresolved withdrawal issues.",
+    "word_count": 240,
+    "pieces": {
+      "theme_lines": [
+        "Delayed or missing withdrawals, account holds, unresponsive support.",
+        "Praise for simplicity, UI, trading features; occasional complaints.",
+        "App praised for ease of use, smooth performance, helpful features."
+      ],
+      "key_observation": "Withdrawal & Fund Issues dominate with 32% share, 126 complaints, avg rating 2.13, dropping 3.3 points. Fee confusion appears in 11 reviews, 2 mention hidden brokerage.",
+      "actions": [
+        "Improve withdrawal processing speed to reduce delays.",
+        "Add clear brokerage fee disclosure on order confirmation screens.",
+        "Implement in-app support ticket escalation for unresolved withdrawal issues."
+      ]
+    }
+  },
+  "explainer": {
+    "fee_id": "brokerage",
+    "title": "Brokerage fee details and additional charges",
+    "bullets": [
+      "Equity delivery brokerage is ₹20 or 0.1% of the order value per executed order, whichever is lower.",
+      "A minimum brokerage of ₹5 applies per executed order.",
+      "18% GST is added on brokerage.",
+      "Brokerage is separate from statutory charges such as STT and stamp duty.",
+      "SEBI caps brokerage for equity delivery at 2.5% of the trade value."
+    ],
+    "sources": [
+      {
+        "title": "Groww — Pricing (official charges page)",
+        "url": "https://groww.in/pricing"
+      },
+      {
+        "title": "Groww Help — What is the charge for a buy order (delivery)?",
+        "url": "https://groww.in/help/stocks,-f&o,-ipo-&-mtf/sx-pricing/what-is-the-charge-for-buy-order-delivery"
+      }
+    ],
+    "last_checked": "01 Dec 2026",
+    "markdown": "### Brokerage fee details and additional charges\n\n- Equity delivery brokerage is ₹20 or 0.1% of the order value per executed order, whichever is lower.\n- A minimum brokerage of ₹5 applies per executed order.\n- 18% GST is added on brokerage.\n- Brokerage is separate from statutory charges such as STT and stamp duty.\n- SEBI caps brokerage for equity delivery at 2.5% of the trade value.\n\n**Official sources:**\n- [Groww — Pricing (official charges page)](https://groww.in/pricing)\n- [Groww Help — What is the charge for a buy order (delivery)?](https://groww.in/help/stocks,-f&o,-ipo-&-mtf/sx-pricing/what-is-the-charge-for-buy-order-delivery)\n\n*Last checked: 01 Dec 2026*"
+  },
+  "doc_entry": {
+    "date": "2026-12-02",
+    "top_themes": [
+      "Withdrawal & Fund Issues",
+      "General Positive Experience",
+      "User-Friendly Experience"
+    ],
+    "weekly_pulse": "## Groww Weekly Product Pulse — 02 Dec 2026\n*Source: 869 Google Play reviews, 09 Sep 2026 – 01 Dec 2026 · avg 4.07★*\n\n**Top themes**\n1. **Withdrawal & Fund Issues** (32.0%, 2.13★, falling) — Delayed or missing withdrawals, account holds, unresponsive support.\n2. **General Positive Experience** (30.2%, 4.07★, falling) — Praise for simplicity, UI, trading features; occasional complaints.\n3. **User-Friendly Experience** (22.3%, 4.4★, steady) — App praised for ease of use, smooth performance, helpful features.\n\n**What users say**\n> \"one of the worst app i am unable to withdraw its been more than week when i click on there is showing something went wrong when i contacted their supprot they told me to create ticket and told me they will reply me in 1 …\" — 1★, Withdrawal & Fund Issues\n> \"Dear Groww Team,I am a regular user of your platform and appreciate how easy you have made investing. I want to share some feedback to help improve the app:What is great:Simple UI: The app is very easy to navigate, even …\" — 5★, General Positive Experience\n> \"Very good app and easy to use and more functions than any other apps.\" — 5★, User-Friendly Experience\n\n**Key observation:** Withdrawal & Fund Issues dominate with 32% share, 126 complaints, avg rating 2.13, dropping 3.3 points. Fee confusion appears in 11 reviews, 2 mention hidden brokerage.\n\n**Action ideas**\n1. Improve withdrawal processing speed to reduce delays.\n2. Add clear brokerage fee disclosure on order confirmation screens.\n3. Implement in-app support ticket escalation for unresolved withdrawal issues.",
+    "identified_fee_issue": "Brokerage on stock orders",
+    "explanation_bullets": [
+      "Equity delivery brokerage is ₹20 or 0.1% of the order value per executed order, whichever is lower.",
+      "A minimum brokerage of ₹5 applies per executed order.",
+      "18% GST is added on brokerage.",
+      "Brokerage is separate from statutory charges such as STT and stamp duty.",
+      "SEBI caps brokerage for equity delivery at 2.5% of the trade value."
+    ],
+    "source_links": [
+      "https://groww.in/pricing",
+      "https://groww.in/help/stocks,-f&o,-ipo-&-mtf/sx-pricing/what-is-the-charge-for-buy-order-delivery"
+    ]
+  },
+  "email": {
+    "subject": "Weekly Product Pulse + Customer Clarification — Brokerage on stock orders (2026-12-02)",
+    "body": "Hi team,\n\nHere is this week's product pulse from Groww Play Store reviews, followed by a reusable support snippet.\n\n— WEEKLY PRODUCT PULSE —\nGroww Weekly Product Pulse — 02 Dec 2026\nSource: 869 Google Play reviews, 09 Sep 2026 – 01 Dec 2026 · avg 4.07★\n\nTop themes\n1. Withdrawal & Fund Issues (32.0%, 2.13★, falling) — Delayed or missing withdrawals, account holds, unresponsive support.\n2. General Positive Experience (30.2%, 4.07★, falling) — Praise for simplicity, UI, trading features; occasional complaints.\n3. User-Friendly Experience (22.3%, 4.4★, steady) — App praised for ease of use, smooth performance, helpful features.\n\nWhat users say\n  \"one of the worst app i am unable to withdraw its been more than week when i click on there is showing something went wrong when i contacted their supprot they told me to create ticket and told me they will reply me in 1 …\" — 1★, Withdrawal & Fund Issues\n  \"Dear Groww Team,I am a regular user of your platform and appreciate how easy you have made investing. I want to share some feedback to help improve the app:What is great:Simple UI: The app is very easy to navigate, even …\" — 5★, General Positive Experience\n  \"Very good app and easy to use and more functions than any other apps.\" — 5★, User-Friendly Experience\n\nKey observation: Withdrawal & Fund Issues dominate with 32% share, 126 complaints, avg rating 2.13, dropping 3.3 points. Fee confusion appears in 11 reviews, 2 mention hidden brokerage.\n\nAction ideas\n1. Improve withdrawal processing speed to reduce delays.\n2. Add clear brokerage fee disclosure on order confirmation screens.\n3. Implement in-app support ticket escalation for unresolved withdrawal issues.\n\n— SUPPORT SNIPPET (copy-paste for customers) —\nBrokerage fee details and additional charges\n• Equity delivery brokerage is ₹20 or 0.1% of the order value per executed order, whichever is lower.\n• A minimum brokerage of ₹5 applies per executed order.\n• 18% GST is added on brokerage.\n• Brokerage is separate from statutory charges such as STT and stamp duty.\n• SEBI caps brokerage for equity delivery at 2.5% of the trade value.\n\nOfficial sources:\n- https://groww.in/pricing\n- https://groww.in/help/stocks,-f&o,-ipo-&-mtf/sx-pricing/what-is-the-charge-for-buy-order-delivery\nLast checked: 01 Dec 2026\n\nThis is a draft for review. Facts-only; no investment advice."
+  },
+  "weekly_counts": {
+    "2026-09-07": 59,
+    "2026-09-14": 61,
+    "2026-09-21": 70,
+    "2026-09-28": 63,
+    "2026-10-05": 66,
+    "2026-10-12": 69,
+    "2026-10-19": 54,
+    "2026-10-26": 61,
+    "2026-11-02": 69,
+    "2026-11-09": 75,
+    "2026-11-16": 69,
+    "2026-11-23": 66,
+    "2026-11-30": 87
+  }
+}
