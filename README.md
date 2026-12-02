@@ -7,7 +7,7 @@ An AI workflow for **Groww** that turns raw Google Play reviews into:
 then — **only after a human approves** — logs both to a **Google Doc** and creates a **Gmail draft** through an
 **n8n MCP server**.
 
-- **Live app:** `https://<your-app>.streamlit.app` *(replace after deploying)*
+- - **Live app:** https://groww-review-pulse-jash-parikh.streamlit.app
 - **Stack:** Python · Streamlit · scikit-learn (KMeans) · MiniLM embeddings · Groq LLM · MCP (Python SDK) · n8n Cloud · Google Docs · Gmail
 
 ---
